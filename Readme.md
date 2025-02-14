@@ -4,6 +4,8 @@
 [![](https://img.shields.io/badge/📖_How_to_use_DevExpress_Examples-e9f6fc?style=flat-square)](https://docs.devexpress.com/GeneralInformation/403183)
 [![](https://img.shields.io/badge/💬_Leave_Feedback-feecdd?style=flat-square)](#does-this-example-address-your-development-requirementsobjectives)
 <!-- default badges end -->
+# WPF Splash Screen Manager - Startup Performance Tests
+
 To minimize the startup time, the Splash Screen Manager facilitates multiple performance enhancements. For example, it only partially loads the DevExpress Theme resources.
 
 Our tests on different PC configurations have shown the following figures.
