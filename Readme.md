@@ -22,7 +22,7 @@ Themed Splash Screen: 170-370 ms
 
 Fluent Splash Screen: 180-370 ms
 
-Use this example to test the startup time of various [splash screens](https://docs.devexpress.com/WPF/DevExpress.Xpf.Core.SplashScreenManager?v=20.1) on your machine.
+Use this example to test the startup time of various [splash screens](https://docs.devexpress.com/WPF/DevExpress.Xpf.Core.SplashScreenManager) on your machine.
 
 To change the splash screen type, uncomment one of the lines in App.xaml.cs and keep the other lines commented out.
 
@@ -34,3 +34,4 @@ The window title shows the time it took to display the splash screen.
 
 (you will be redirected to DevExpress.com to submit your response)
 <!-- feedback end -->
+
